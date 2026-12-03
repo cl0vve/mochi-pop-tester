@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kebijakan Privasi — Mochi Pop: Block Puzzle | Clovve's Production</title>
+    <style>
+      :root {
+        --bg: #fff5f7;
+        --card: #ffffff;
+        --ink: #2a183b;
+        --muted: #5c4b6e;
+        --pink: #ff4f93;
+        --pink-dark: #c81e65;
+        --border: #ffd6e6;
+        --soft-pill: #fff0f6;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: 'Nunito', 'Segoe UI', Roboto, Arial, sans-serif;
+        color: var(--ink);
+        background: radial-gradient(circle at top right, #ffe0ec 0%, var(--bg) 52%, #fef3c7 100%);
+        padding: 24px 14px 48px;
+        line-height: 1.65;
+      }
+      .wrap {
+        max-width: 780px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 2.5px solid var(--border);
+        border-radius: 26px;
+        padding: 26px 22px 28px;
+        box-shadow: 0 18px 44px rgba(131, 24, 67, 0.12);
+      }
+      .top-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 14px;
+      }
+      .brand-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--soft-pill);
+        border: 1.5px solid #f9a8d4;
+        color: var(--pink-dark);
+        font-weight: 800;
+        font-size: 13px;
+        padding: 5px 12px;
+        border-radius: 999px;
+      }
+      .lang-switch {
+        display: inline-flex;
+        gap: 6px;
+        background: #f8fafc;
+        border: 1.5px solid #e2e8f0;
+        border-radius: 999px;
+        padding: 3px;
+      }
+      .lang-btn {
+        border: none;
+        background: transparent;
+        color: var(--muted);
+        font: inherit;
+        font-size: 12.5px;
+        font-weight: 800;
+        padding: 5px 12px;
+        border-radius: 999px;
+        cursor: pointer;
+      }
+      .lang-btn.active {
+        background: var(--pink);
+        color: #ffffff;
+      }
+      h1 {
+        margin: 4px 0 6px;
+        font-size: clamp(22px, 4vw, 30px);
+        line-height: 1.2;
+        color: var(--ink);
+      }
+      .meta {
+        font-size: 13px;
+        color: var(--muted);
+        font-weight: 700;
+        margin-bottom: 20px;
+        padding-bottom: 14px;
+        border-bottom: 1.5px dashed var(--border);
+      }
+      section {
+        margin-bottom: 18px;
+      }
+      h2 {
+        margin: 0 0 6px;
+        font-size: 16.5px;
+        color: var(--pink-dark);
+      }
+      p,
+      ul {
+        margin: 0 0 8px;
+        font-size: 14.5px;
+        color: #3f2e52;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 4px;
+      }
+      a {
+        color: var(--pink-dark);
+        font-weight: 700;
+      }
+      .contact-box {
+        background: linear-gradient(135deg, #fff5f8 0%, #fef9c3 100%);
+        border: 2px solid #fbcfe8;
+        border-radius: 18px;
+        padding: 14px 16px;
+        margin-top: 20px;
+      }
+      .hidden {
+        display: none;
+      }
+      footer {
+        margin-top: 22px;
+        text-align: center;
+        font-size: 12px;
+        color: var(--muted);
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="top-bar">
+        <span class="brand-pill">🍀 Clovve's Production · Mochi Pop: Block Puzzle</span>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="btn-id">🇮🇩 Indonesia</button>
+          <button type="button" class="lang-btn" id="btn-en">🇬🇧 English</button>
+        </div>
+      </div>
+
+      <article id="policy-id">
+        <h1>Kebijakan Privasi (Privacy Policy)</h1>
+        <div class="meta">
+          Aplikasi: <strong>Mochi Pop: Block Puzzle</strong> &nbsp;·&nbsp;
+          Pengembang: <strong>Clovve's Production</strong> &nbsp;·&nbsp;
+          Berlaku sejak: <strong>29 November 2026</strong>
+        </div>
+
+        <section>
+          <h2>1. Pendahuluan</h2>
+          <p>
+            Kebijakan Privasi ini menjelaskan bagaimana <strong>Clovve's Production</strong> menangani
+            informasi saat Anda memainkan game <strong>Mochi Pop: Block Puzzle</strong> di Android
+            maupun melalui browser web. Kami berkomitmen menjaga privasi pemain dan hanya memproses
+            data seminimal mungkin agar game berfungsi dengan baik.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. Data yang Disimpan Secara Lokal di Perangkat</h2>
+          <p>
+            Game ini <strong>tidak memerlukan akun, pendaftaran, maupun login</strong>. Seluruh
+            progres permainan disimpan langsung di penyimpanan lokal perangkat Anda
+            (<code>localStorage</code>), meliputi:
+          </p>
+          <ul>
+            <li>Progres stage, jumlah bintang, rekor skor Mode Klasik, dan streak Tantangan Harian.</li>
+            <li>Koin, inventaris booster, maskot, serta aksesori yang sudah dibuka/dipilih.</li>
+            <li>Pengaturan audio (musik &amp; efek suara), getaran, bahasa, dan status pengingat notifikasi.</li>
+          </ul>
+          <p>Data lokal tersebut tidak dikirim ke server milik Clovve's Production.</p>
+        </section>
+
+        <section>
+          <h2>3. Layanan Iklan Pihak Ketiga (Google AdMob)</h2>
+          <p>
+            Untuk menghadirkan iklan berhadiah (<em>Rewarded Ads</em>) dan iklan jeda
+            (<em>Interstitial Ads</em>), aplikasi dapat mengintegrasikan <strong>Google AdMob</strong>.
+            Google beserta mitra iklannya dapat mengumpulkan dan memproses data teknis secara
+            otomatis seperti:
+          </p>
+          <ul>
+            <li>ID Iklan Android (<em>Advertising ID</em>) atau pengidentifikasi perangkat non-permanen.</li>
+            <li>Alamat IP, jenis perangkat, versi sistem operasi, interaksi iklan, dan log diagnostik.</li>
+          </ul>
+          <p>
+            Anda dapat mengatur ulang atau menonaktifkan personalisasi iklan melalui menu
+            <strong>Pengaturan &gt; Google &gt; Iklan</strong> di perangkat Android Anda, atau
+            membaca kebijakan Google di
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+            serta
+            <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Kebijakan Google AdMob</a>.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. Pembelian Dalam Aplikasi (Google Play Billing)</h2>
+          <p>
+            Transaksi opsional seperti paket <strong>Bebas Iklan (Remove Ads)</strong> atau
+            <strong>Paket Booster</strong> diproses sepenuhnya oleh <strong>Google Play Billing</strong>.
+            Clovve's Production tidak pernah mengumpulkan atau menyimpan nomor kartu, rekening,
+            maupun detail pembayaran pribadi Anda.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. Notifikasi Pengingat Lokal</h2>
+          <p>
+            Dengan persetujuan Anda pada layar awal atau di menu Pengaturan, game dapat menjadwalkan
+            <strong>notifikasi lokal di perangkat</strong> untuk mengingatkan waktu bermain, misi harian,
+            serta klaim hadiah harian / <em>Free Spin</em>. Notifikasi ini dijadwalkan secara lokal tanpa
+            pelacakan lokasi dan dapat dimatikan kapan saja lewat Pengaturan game maupun Pengaturan HP.
+          </p>
+        </section>
+
+        <section>
+          <h2>6. Privasi Anak</h2>
+          <p>
+            Clovve's Production tidak secara sengaja mengumpulkan informasi pribadi apa pun dari
+            anak-anak di bawah usia 13 tahun (atau batas usia sesuai hukum setempat). Jika Anda
+            adalah orang tua atau wali yang meyakini adanya data yang perlu ditinjau, silakan hubungi
+            kami melalui email di bawah agar kami dapat segera menindaklanjutinya.
+          </p>
+        </section>
+
+        <section>
+          <h2>7. Penyimpanan &amp; Penghapusan Data</h2>
+          <p>
+            Karena progres tersimpan lokal di perangkat Anda, Anda dapat menghapus seluruh data game
+            kapan saja melalui tombol <em>Mulai dari Awal / Reset</em> di menu utama, menghapus data
+            aplikasi/browser, atau mencopot pemasangan (<em>uninstall</em>) aplikasi dari perangkat.
+          </p>
+        </section>
+
+        <section>
+          <h2>8. Perubahan Kebijakan &amp; Kontak Resmi</h2>
+          <p>
+            Kebijakan Privasi ini dapat diperbarui sewaktu-waktu seiring pembaruan fitur game. Setiap
+            perubahan akan dipublikasikan langsung di halaman ini beserta tanggal berlaku terbaru.
+          </p>
+          <div class="contact-box">
+            <strong>Kontak Pengembang (Clovve's Production):</strong><br />
+            Email: <a href="mailto:clovvestory@gmail.com">clovvestory@gmail.com</a>
+          </div>
+        </section>
+      </article>
+
+      <article id="policy-en" class="hidden">
+        <h1>Privacy Policy</h1>
+        <div class="meta">
+          Application: <strong>Mochi Pop: Block Puzzle</strong> &nbsp;·&nbsp;
+          Developer: <strong>Clovve's Production</strong> &nbsp;·&nbsp;
+          Effective Date: <strong>November 29, 2026</strong>
+        </div>
+
+        <section>
+          <h2>1. Overview</h2>
+          <p>
+            This Privacy Policy explains how <strong>Clovve's Production</strong> handles information
+            when you play <strong>Mochi Pop: Block Puzzle</strong> on Android devices or web
+            browsers. We respect your privacy and keep data processing minimal.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. Information Stored Locally on Your Device</h2>
+          <p>
+            The game <strong>does not require account registration or login</strong>. Game progress
+            is stored locally on your device using browser/app local storage (<code>localStorage</code>),
+            including:
+          </p>
+          <ul>
+            <li>Stage progress, earned stars, Classic Mode high scores, and Daily Puzzle streaks.</li>
+            <li>In-game coins, booster inventory, unlocked mascots, and accessories.</li>
+            <li>Audio settings (music &amp; SFX), haptics, language choice, and reminder preferences.</li>
+          </ul>
+          <p>This local gameplay data is not transmitted to servers operated by Clovve's Production.</p>
+        </section>
+
+        <section>
+          <h2>3. Third-Party Advertising (Google AdMob)</h2>
+          <p>
+            To support optional Rewarded Ads and Interstitial Ads, the Android version may integrate
+            <strong>Google AdMob</strong>. Google and its advertising partners may automatically
+            collect device and diagnostic information such as:
+          </p>
+          <ul>
+            <li>Android Advertising ID or non-persistent device identifiers.</li>
+            <li>IP address, device model, OS version, ad interaction, and crash/diagnostic telemetry.</li>
+          </ul>
+          <p>
+            You can opt out of personalized advertising or reset your Advertising ID in
+            <strong>Android Settings &gt; Google &gt; Ads</strong>, or review Google's policies at
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+            and
+            <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Disclosure</a>.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. In-App Purchases (Google Play Billing)</h2>
+          <p>
+            Optional purchases such as <strong>Remove Ads</strong> or <strong>Booster Packs</strong>
+            are processed securely through <strong>Google Play Billing</strong>. Clovve's Production
+            never receives or stores your credit card or payment account details.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. Local Daily Reminder Notifications</h2>
+          <p>
+            If you grant notification permission during onboarding or in Settings, the app can schedule
+            <strong>local device notifications</strong> to remind you about playtime, Daily Quests,
+            and Daily Gift / Free Spin rewards. These reminders run locally without location tracking
+            and may be turned off at any time in the game Settings or OS Settings.
+          </p>
+        </section>
+
+        <section>
+          <h2>6. Children's Privacy</h2>
+          <p>
+            Clovve's Production does not knowingly collect personal information directly from children
+            under 13 years of age (or the applicable age in your jurisdiction). If you are a parent or
+            guardian with privacy questions, please contact us via the email below.
+          </p>
+        </section>
+
+        <section>
+          <h2>7. Data Retention &amp; Deletion</h2>
+          <p>
+            Because gameplay state lives locally on your device, you can delete it anytime via the
+            in-game reset option, clearing app/browser storage, or uninstalling the application.
+          </p>
+        </section>
+
+        <section>
+          <h2>8. Policy Changes &amp; Contact</h2>
+          <p>
+            We may update this Privacy Policy when new features or SDK integrations are introduced.
+            Any revisions will be posted on this page with an updated effective date.
+          </p>
+          <div class="contact-box">
+            <strong>Developer Contact (Clovve's Production):</strong><br />
+            Email: <a href="mailto:clovvestory@gmail.com">clovvestory@gmail.com</a>
+          </div>
+        </section>
+      </article>
+
+      <footer>© 2026 Clovve's Production · Mochi Pop: Block Puzzle</footer>
+    </main>
+
+    <script>
+      const btnId = document.getElementById('btn-id');
+      const btnEn = document.getElementById('btn-en');
+      const docId = document.getElementById('policy-id');
+      const docEn = document.getElementById('policy-en');
+
+      function setLang(lang) {
+        const isEn = lang === 'en';
+        docId.classList.toggle('hidden', isEn);
+        docEn.classList.toggle('hidden', !isEn);
+        btnId.classList.toggle('active', !isEn);
+        btnEn.classList.toggle('active', isEn);
+        document.documentElement.lang = lang;
+      }
+
+      btnId.addEventListener('click', () => setLang('id'));
+      btnEn.addEventListener('click', () => setLang('en'));
+      if (new URLSearchParams(window.location.search).get('lang') === 'en') {
+        setLang('en');
+      }
+    </script>
+  </body>
+</html>

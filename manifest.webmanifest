@@ -1,0 +1,31 @@
+{
+  "name": "Mochi Pop: Block Puzzle",
+  "short_name": "Mochi Pop",
+  "description": "Cute 8x8 pastry block puzzle adventure with Mochi buddies, Classic Endless mode, Spreading Jam, Waffles, and Daily Puzzles.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFD5C8",
+  "theme_color": "#FF7EB6",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
